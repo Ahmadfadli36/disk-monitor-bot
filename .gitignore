@@ -1,0 +1,9 @@
+# Jangan pernah commit file ini ke GitHub!
+.env
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
